@@ -1,4 +1,3 @@
-# handheld-gaming-console
-A ESP32 based gaming console with a 4" TFT Display and a Joystick Module made by a academic high-school student from southern Germany. 
+# OpenConsole
+OpenConsole is a simple gaming console that can be made by yourself using simple parts such as an ESP32, a ST7796S Display and a Joystick. Additionally you need a 3d printer but then you are ready to go. 
 
-I used a Heltec ESP32 LoRa V4 which can be replaced by other ESP32 Models that have the same size. The display is a ST7796S 4" TFT Display and the Joystick is a KY-023. The whole Programm is based on Arduino using multiple homemade librarys.
